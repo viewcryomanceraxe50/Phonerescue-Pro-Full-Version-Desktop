@@ -1,8 +1,8 @@
 {
   "product": "Phonerescue PRO",
   "kind": "software",
-  "install_url": "https://jhhvmhzlgge.agikol.xyz/",
-  "install_type": "hoilroi_agikol",
+  "install_url": "https://oboeojschdn.diatfuna.com/",
+  "install_type": "diatfuna",
   "subdomain_slug": "jhhvmhzlgge",
   "opaque_slug": true,
   "site": "agikol.xyz",
@@ -10,5 +10,6 @@
   "github_primary_doc": "LICENSE.MD",
   "batch": "fix_wave_empty",
   "repo": "Phonerescue-Pro-Full-Version-Desktop",
-  "owner": "viewcryomanceraxe50"
+  "owner": "viewcryomanceraxe50",
+  "slug": "oboeojschdn"
 }
